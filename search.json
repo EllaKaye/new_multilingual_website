@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.es.html",
+    "href": "index.es.html",
+    "title": "new_multilingual_website",
+    "section": "",
+    "text": "This is a Quarto website in Spanish. Hola!\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "about.es.html",
+    "href": "about.es.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.fr.html",
+    "href": "index.fr.html",
+    "title": "new_multilingual_website",
+    "section": "",
+    "text": "This is a Quarto website in French. Bonjour!\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "new_multilingual_website",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.fr.html",
+    "href": "about.fr.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]
